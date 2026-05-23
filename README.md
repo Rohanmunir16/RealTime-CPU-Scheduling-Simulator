@@ -63,11 +63,8 @@ python main.py
 * Multi-Core CPU Simulation
 * Deadlock Detection
 * Memory Management Simulation
-
 ---
 
 ## Author
 
 ROHAN MUNIR
-
-
